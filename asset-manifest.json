@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Front_Lab7/static/css/main.640a4260.css",
+    "main.js": "/Front_Lab7/static/js/main.a67af856.js",
+    "static/js/453.117b0875.chunk.js": "/Front_Lab7/static/js/453.117b0875.chunk.js",
+    "static/media/varash.jpg": "/Front_Lab7/static/media/varash.cde9c8a0cd89653b837a.jpg",
+    "index.html": "/Front_Lab7/index.html",
+    "main.640a4260.css.map": "/Front_Lab7/static/css/main.640a4260.css.map",
+    "main.a67af856.js.map": "/Front_Lab7/static/js/main.a67af856.js.map",
+    "453.117b0875.chunk.js.map": "/Front_Lab7/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.640a4260.css",
+    "static/js/main.a67af856.js"
+  ]
+}
